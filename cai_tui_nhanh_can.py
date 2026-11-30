@@ -9,7 +9,6 @@ def upper_bound(i, total_weight, total_value):
         if a[j] <= remain:
             remain -= a[j]
             bound += c[j]
-
         else:
             bound += (c[j] * remain + a[j] - 1) // a[j]
             break
