@@ -6,3 +6,5 @@ for i in range(1,n+1):
     else:
         dp.append(sum(dp[i-k:i]))
 print(2**n-dp[n])
+
+##chứa k chữ số 0 liên tiếp

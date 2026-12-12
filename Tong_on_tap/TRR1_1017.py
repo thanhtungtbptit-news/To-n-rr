@@ -11,4 +11,5 @@ print(len(res))
 if res:
     print(*res)
 
+#Tập A = {2, 5}, B = {1, 2} nên hợp của hai tập A và B là {1, 2, 5}.
 
